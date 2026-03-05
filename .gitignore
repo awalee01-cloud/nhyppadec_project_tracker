@@ -1,0 +1,30 @@
+# Environment variables (contains sensitive data)
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Backup files
+*.bak
+*~
+
+# Uploads (may contain user data)
+uploads/*
+!uploads/projects/.htaccess
+!uploads/logos/.htaccess
